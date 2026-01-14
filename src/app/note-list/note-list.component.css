@@ -1,0 +1,101 @@
+/* Título principal */
+h2 {
+    color: #c94c8a;
+    font-weight: bold;
+}
+
+/* Container de notas */
+.notes-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+/* Card de cada nota */
+.card {
+    background-color: #fff;
+    border: 2px solid #c94c8a;
+    border-radius: 10px;
+    padding: 15px;
+    width: 250px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* Título de cada nota */
+.card h3 {
+    color: #c94c8a;
+    margin-bottom: 5px;
+}
+
+/* Conteúdo da nota */
+.card p {
+    color: #555;
+}
+
+/* Cor da data (se tiver) */
+.card p:last-child {
+    color: #c94c8a;
+    font-size: 0.8rem;
+    opacity: 0.8;
+}
+
+/* Inputs e textarea (criar e editar) */
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    font-size: 14px;
+    border-radius: 6px;
+    border: 1px solid #c94c8a;
+    box-sizing: border-box;
+}
+
+/* Inputs de edição inline dentro do card */
+.card input, .card textarea {
+    font-size: 14px;
+}
+
+/* Botões dentro do card */
+.card button {
+    background-color: #c94c8a;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background 0.3s;
+    margin-right: 5px;
+}
+
+.card button:hover {
+    background-color: #a03a6a;
+}
+
+/* Botão de criar nova anotação */
+a button {
+    background-color: #c94c8a;
+    color: white;
+    border: none;
+    padding: 10px 16px;  /* mesmo que os botões do card */
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 14px;     /* igual ao card */
+    cursor: pointer;
+    text-decoration: none;
+    margin-top: 20px;
+    transition: background 0.3s;
+}
+
+a button:hover {
+    background-color: #a03a6a;
+}
+
+/* Remove sublinhado do link */
+a {
+    text-decoration: none;
+}
+

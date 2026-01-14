@@ -1,0 +1,29 @@
+<h2>Nova Tarefa</h2>
+
+<form (ngSubmit)="salvar()">
+  <label>Título:</label><br>
+  <input type="text" [(ngModel)]="task.titulo" name="titulo" required><br><br>
+
+  <label>Descrição:</label><br>
+  <textarea [(ngModel)]="task.descricao" name="descricao" required></textarea><br><br>
+
+  <label>Status:</label><br>
+  <select [(ngModel)]="task.status" name="status">
+    <option value="A_FAZER">A Fazer</option>
+    <option value="EM_ANDAMENTO">Em Andamento</option>
+    <option value="CONCLUIDA">Concluída</option>
+  </select><br><br>
+
+  <label>Data:</label><br>
+  <input type="date" [(ngModel)]="task.data" name="data" required><br><br>
+
+<div class="botoes">
+  <button type="submit" class="btn-principal">Salvar</button>
+  <a routerLink="/task-list" class="btn-principal">Voltar</a>
+</div>
+
+
+  
+</form>
+
+

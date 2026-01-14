@@ -1,0 +1,18 @@
+<h2>Nova Anotação</h2>
+
+<form (ngSubmit)="salvar()">
+  <label>Título:</label><br>
+  <input type="text" [(ngModel)]="note.titulo" name="titulo" required><br><br>
+
+  <label>Conteúdo:</label><br>
+  <textarea [(ngModel)]="note.conteudo" name="conteudo" required></textarea><br><br>
+
+ 
+
+<div class="acoes">
+  <button type="submit">Salvar</button>
+  <a routerLink="/note-list">Voltar</a>
+</div>
+</form>
+
+

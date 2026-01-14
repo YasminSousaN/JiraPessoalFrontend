@@ -1,0 +1,43 @@
+/* Container principal que segura o menu e o conteúdo */
+.container {
+    display: flex;
+    height: 100vh;
+}
+
+/* Mudando a barra lateral de azul para rosa */
+nav {
+    background-color: #c94c8a; /* Seu rosa principal */
+    width: 250px;             /* Largura da barra lateral */
+    color: white;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
+
+/* Título "Jira Pessoal" */
+nav h1 {
+    font-size: 24px;
+    margin-bottom: 30px;
+    color: white;
+}
+
+/* Links do menu (Tarefas, Notas, etc) */
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 12px 0;
+    font-weight: 500;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1); /* Linha sutil divisória */
+}
+
+nav a:hover {
+    color: #ffe6f0; /* Rosa clarinho ao passar o mouse */
+}
+
+/* Área branca onde as tarefas aparecem */
+main {
+    flex: 1;
+    background-color: #f8f9fa; /* Um cinza bem clarinho ou branco para o fundo */
+    padding: 20px;
+    overflow-y: auto;
+}

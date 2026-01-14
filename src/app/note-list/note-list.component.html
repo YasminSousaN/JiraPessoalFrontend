@@ -1,0 +1,47 @@
+<h2>Minhas Anotações</h2>
+
+<div *ngIf="notes.length === 0">
+  Nenhuma anotação cadastrada
+</div>
+
+<div class="notes-container">
+
+  <div *ngFor="let note of notes" class="card">
+
+    <!-- VISUALIZAÇÃO NORMAL -->
+    <div *ngIf="notaEmEdicao?.id !== note.id">
+
+      <h3>{{ note.titulo }}</h3>
+      <p>{{ note.conteudo }}</p>
+
+      <div class="botoes-card">
+        <button class="btn-editar" (click)="editar(note)">Editar</button>
+        <button class="btn-deletar" (click)="deletar(note.id)">Deletar</button>
+      </div>
+
+    </div>
+
+    <!-- MODO EDIÇÃO -->
+    <div *ngIf="notaEmEdicao?.id === note.id">
+
+      <input
+        type="text"
+        [(ngModel)]="notaEmEdicao.titulo"
+        placeholder="Título"
+      />
+
+      <textarea
+        [(ngModel)]="notaEmEdicao.conteudo"
+        placeholder="Conteúdo"
+      ></textarea>
+
+      <div class="botoes-card">
+        <button class="btn-salvar" (click)="salvarEdicao()">Salvar</button>
+        <button class="btn-cancelar" (click)="cancelarEdicao()">Cancelar</button>
+      </div>
+
+    </div>
+
+  </div>
+
+</div>

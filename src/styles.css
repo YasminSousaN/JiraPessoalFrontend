@@ -1,0 +1,101 @@
+/* ====== Container ====== */
+.container {
+  display: flex;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  background-color: #f4f5f7;
+}
+
+/* ====== Sidebar ====== */
+.sidebar {
+  width: 220px;
+  background-color: #0747a6;
+  color: white;
+  padding: 20px;
+}
+
+.sidebar h2 {
+  margin-top: 0;
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar ul li {
+  margin-bottom: 1rem;
+}
+
+.sidebar ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.sidebar ul li a.active {
+  text-decoration: underline;
+}
+
+/* ====== Main Content ====== */
+.main-content {
+  flex: 1;
+  padding: 20px;
+}
+
+/* ====== Cards ====== */
+.card {
+  background-color: white;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+  margin-top: 0;
+}
+
+/* ====== Status colors ====== */
+.status-A_FAZER {
+  color: #0052cc;
+  font-weight: bold;
+}
+
+.status-EM_ANDAMENTO {
+  color: #ff991f;
+  font-weight: bold;
+}
+
+.status-CONCLUIDA {
+  color: #36b37e;
+  font-weight: bold;
+}
+
+/* ====== Botões ====== */
+button {
+  background-color: #0747a6;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-left: 10px;
+}
+
+button:hover {
+  background-color: #0052cc;
+}
+
+/* ====== Form Inputs ====== */
+input, textarea, select {
+  width: 100%;
+  padding: 6px 8px;
+  margin-bottom: 10px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+

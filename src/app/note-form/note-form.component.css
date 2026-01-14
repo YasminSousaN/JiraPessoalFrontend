@@ -1,0 +1,72 @@
+h2 {
+    color: #c94c8a; /* Seu rosa principal */
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+label {
+    color: #c94c8a;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+input[type="text"], 
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 2px solid #ffcce6; /* Rosa clarinho */
+    border-radius: 8px;
+    outline: none;
+    box-sizing: border-box; /* Garante que não passe da largura da tela */
+    font-family: Arial, sans-serif;
+}
+
+/* Quando você clica para escrever, a borda fica mais forte */
+input[type="text"]:focus, 
+textarea:focus {
+    border-color: #c94c8a;
+}
+
+textarea {
+    height: 150px; /* Deixa o campo de conteúdo mais alto */
+    resize: vertical; /* Permite que o usuário aumente a altura, se quiser */
+}
+
+/* Botão Salvar */
+button[type="submit"] {
+    background-color: #c94c8a;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+    margin-top: 10px;
+}
+
+button[type="submit"]:hover {
+    background-color: #a03a6a;
+}
+
+/* Link Voltar transformado em botão discreto */
+a {
+    display: inline-block;
+    margin-top: 20px;
+    color: #c94c8a;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    margin-left: 15px; /* Espaço entre o botão salvar e o voltar */
+}
+
+a:hover {
+    text-decoration: underline;
+    color: #a03a6a;
+}
+
+.acoes {
+    display: flex;
+    align-items: center;
+}

@@ -1,0 +1,99 @@
+<h2>Meu Jira Pessoal</h2>
+
+<div class="board">
+
+  <!-- A FAZER -->
+  <div class="column">
+    <h3>A Fazer</h3>
+    <div
+      cdkDropList
+      #aFazerList="cdkDropList"
+      [cdkDropListData]="aFazer"
+      [cdkDropListConnectedTo]="[emAndamentoList, concluidaList]"
+      (cdkDropListDropped)="drop($event, 'A_FAZER')"
+      class="lista"
+    >
+      <div class="task-card" *ngFor="let task of aFazer" cdkDrag>
+        <ng-container *ngIf="taskEmEdicao?.id === task.id; else viewModeAFazer">
+          <input [(ngModel)]="taskEmEdicao.titulo" placeholder="Título" />
+          <textarea [(ngModel)]="taskEmEdicao.descricao" placeholder="Descrição"></textarea>
+          <input type="date" [(ngModel)]="taskEmEdicao.data" />
+          <button (click)="salvarEdicao()">Salvar</button>
+          <button (click)="cancelarEdicao()">Cancelar</button>
+        </ng-container>
+        <ng-template #viewModeAFazer>
+          <p class="task-date">{{ task.data | date:'dd/MM/yyyy' }}</p>
+          <strong>{{ task.titulo }}</strong>
+          <p>{{ task.descricao }}</p>
+          <button (click)="editar(task)">Editar</button>
+          <button (click)="deletar(task.id)">Excluir</button>
+        </ng-template>
+      </div>
+    </div>
+  </div>
+
+  <!-- EM ANDAMENTO -->
+  <div class="column">
+    <h3>Em Andamento</h3>
+    <div
+      cdkDropList
+      #emAndamentoList="cdkDropList"
+      [cdkDropListData]="emAndamento"
+      [cdkDropListConnectedTo]="[aFazerList, concluidaList]"
+      (cdkDropListDropped)="drop($event, 'EM_ANDAMENTO')"
+      class="lista"
+    >
+      <div class="task-card" *ngFor="let task of emAndamento" cdkDrag>
+        <ng-container *ngIf="taskEmEdicao?.id === task.id; else viewModeDoing">
+          <input [(ngModel)]="taskEmEdicao.titulo" placeholder="Título" />
+          <textarea [(ngModel)]="taskEmEdicao.descricao" placeholder="Descrição"></textarea>
+          <input type="date" [(ngModel)]="taskEmEdicao.data" />
+          <button (click)="salvarEdicao()">Salvar</button>
+          <button (click)="cancelarEdicao()">Cancelar</button>
+        </ng-container>
+        <ng-template #viewModeDoing>
+          <p class="task-date">{{ task.data | date:'dd/MM/yyyy' }}</p>
+          <strong>{{ task.titulo }}</strong>
+          <p>{{ task.descricao }}</p>
+          <button (click)="editar(task)">Editar</button>
+          <button (click)="deletar(task.id)">Excluir</button>
+        </ng-template>
+      </div>
+    </div>
+  </div>
+
+  <!-- CONCLUÍDA -->
+  <div class="column">
+    <h3>Concluída</h3>
+    <div
+      cdkDropList
+      #concluidaList="cdkDropList"
+      [cdkDropListData]="concluida"
+      [cdkDropListConnectedTo]="[aFazerList, emAndamentoList]"
+      (cdkDropListDropped)="drop($event, 'CONCLUIDA')"
+      class="lista"
+    >
+      <div class="task-card" *ngFor="let task of concluida" cdkDrag>
+        <ng-container *ngIf="taskEmEdicao?.id === task.id; else viewModeDone">
+          <input [(ngModel)]="taskEmEdicao.titulo" placeholder="Título" />
+          <textarea [(ngModel)]="taskEmEdicao.descricao" placeholder="Descrição"></textarea>
+          <input type="date" [(ngModel)]="taskEmEdicao.data" />
+          <button (click)="salvarEdicao()">Salvar</button>
+          <button (click)="cancelarEdicao()">Cancelar</button>
+        </ng-container>
+        <ng-template #viewModeDone>
+          <p class="task-date">{{ task.data | date:'dd/MM/yyyy' }}</p>
+          <strong>{{ task.titulo }}</strong>
+          <p>{{ task.descricao }}</p>
+          <button (click)="editar(task)">Editar</button>
+          <button (click)="deletar(task.id)">Excluir</button>
+        </ng-template>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<a routerLink="/task-form" class="nova">Nova tarefa</a>
+
+

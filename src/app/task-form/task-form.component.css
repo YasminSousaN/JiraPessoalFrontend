@@ -1,0 +1,93 @@
+/* Estilo para o título do formulário */
+h2 {
+    color: #c94c8a; /* Seu rosa principal */
+    margin-bottom: 20px;
+}
+
+/* Estilo para o botão de salvar/enviar dentro do formulário */
+button {
+    background-color: #c94c8a;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #a03a6a; /* Rosa mais escuro */
+}
+
+/* Isso garante que tanto o <button> quanto o <a> fiquem iguais */
+.btn-principal {
+    display: inline-flex;       /* Alinha texto e ícones no centro */
+    align-items: center;
+    justify-content: center;
+    background-color: #c94c8a;  /* Seu rosa principal */
+    color: white !important;    /* Força o texto a ser branco no link */
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 14px;
+    text-decoration: none;      /* Tira o sublinhado do link */
+    border: none;               /* Tira a borda padrão do botão */
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    height: 40px;               /* Altura fixa para os dois ficarem iguais */
+    box-sizing: border-box;     /* Garante que o padding não mude o tamanho */
+}
+
+.btn-principal:hover {
+    background-color: #a03a6a;  /* Rosa escuro no hover */
+    text-decoration: none;
+}
+
+/* Espaçamento entre os botões */
+.botoes {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+/* Estilo para os campos de entrada (inputs) para combinarem */
+input, select, textarea {
+    border: 1px solid #ffcce6; /* Borda rosa clarinho */
+    border-radius: 5px;
+    padding: 8px;
+    outline-color: #c94c8a; /* Cor do foco ao clicar */
+}
+/* Estiliza a caixa do seletor */
+select {
+    background-color: #fff;
+    border: 2px solid #c94c8a; /* Borda rosa principal */
+    color: #c94c8a;           /* Cor do texto dentro */
+    padding: 8px;
+    border-radius: 8px;
+    outline: none;            /* Remove aquele contorno azul ao clicar */
+    cursor: pointer;
+    width: 100%;              /* Ajusta a largura se necessário */
+}
+
+/* Tenta mudar a cor das opções (o suporte varia por navegador) */
+select option {
+    background-color: #fff;
+    color: #c94c8a;
+}
+
+/* Quando o seletor está em foco (clicado) */
+select:focus {
+    border-color: #a03a6a;     /* Rosa mais escuro no clique */
+    box-shadow: 0 0 5px rgba(201, 76, 138, 0.3); /* Brilho rosa suave */
+}
+
+input {
+    border: 2px solid #ffcce6;
+}
+input:focus {
+    border-color: #c94c8a;
+    outline: none;
+}
+
+
